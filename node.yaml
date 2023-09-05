@@ -1,0 +1,8 @@
+name: form-dialog
+bundleName: FLOWNET_FORM_DIALOG
+features:
+  form: true
+dependencies:
+  - path: dist/two
+    package: "@flownet/form-node-core"
+    version: ^0.1

@@ -1,0 +1,16 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/form-dialog"
+        version: 0.1.2
+  - name: gitlab
+    deploy:
+      params:
+        name: form-dialog
+        branch: staging
+    enabled: true
+    build:
+      id: ceb0a8e7-bed5-4b2b-a425-26f70bad2e4e
+      ts: 1693875555918
