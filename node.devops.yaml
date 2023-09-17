@@ -4,7 +4,10 @@ targets:
     deploy:
       params:
         name: "@flownet/form-dialog"
-        version: 0.1.5
+        version: 0.2.1
+    build:
+      id: ad527dac-91f0-4896-bbdf-5c49fc65eaa6
+      ts: 1694976851313
   - name: gitlab
     deploy:
       params:
@@ -12,5 +15,5 @@ targets:
         branch: staging
     enabled: true
     build:
-      id: 80b0d658-2113-48b7-9147-45b934e3f02a
-      ts: 1693875867975
+      id: ad527dac-91f0-4896-bbdf-5c49fc65eaa6
+      ts: 1694976860071
