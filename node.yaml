@@ -1,3 +1,4 @@
 name: form-dialog
 features:
   form: true
+  app_library_enabled: true
