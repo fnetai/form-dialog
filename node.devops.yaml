@@ -1,19 +1,11 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/form-dialog"
-        version: 0.2.4
-    build:
-      id: qwaLNNAPI7PDBeLbqz90hUUs
-      ts: 1696559579464
-  - name: gitlab
-    deploy:
-      params:
-        name: form-dialog
-        branch: staging
+    params:
+      name: "@flownet/form-dialog"
+      version: 0.2.5
+  - name: gcs
     enabled: true
-    build:
-      id: qwaLNNAPI7PDBeLbqz90hUUs
-      ts: 1696559587481
+    params:
+      name: "@flownet/form-dialog"
+      version: 0.2.5

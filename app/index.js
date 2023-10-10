@@ -9,8 +9,8 @@ export default function App() {
             description="Description is here"
             controls={[
                 { title: "Next" },
-                { title: "Back",action:()=>alert(1) },
-                { title: "Do something" }
+                { title: "Back" },
+                { title: "..." },
             ]}
         />
     );
