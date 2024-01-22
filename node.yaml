@@ -1,6 +1,3 @@
 name: form-dialog
-features:
-  form: true
-  cli: false
-  # app:
-  #   extend: false
+npm::name: "@flownet/form-dialog"
+s::repo.url: https://gitlab.com/fnetai/form-dialog.git
