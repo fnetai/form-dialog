@@ -1,12 +1,8 @@
-"use strict";
-
 import React from 'react';
-import Layout from "@flownet/react-layout-asya";
+import Layout from "@fnet/react-layout-asya";
 
-export default (props) => {
-    
+export default (props) => {    
     return (
-        <Layout {...props}>
-        </Layout>
+        <Layout {...props}/>
     );
 }
