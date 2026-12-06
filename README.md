@@ -1,16 +1,30 @@
 # @fnet/form-dialog
 
-This project provides a simple mechanism for rendering form dialogs using predefined layouts. It leverages the `@fnet/react-layout-asya` component to manage the layout, offering you a straightforward way to create dialog forms without needing to handle the layout complexities manually.
+The Flownet form for a screen that says something and asks for nothing: a welcome, a
+statement between two questions, a busy screen, the end.
 
-## How It Works
+```yaml
+- welcome:
+    form: npm:@fnet/form-dialog
+    props:
+      title: Tell us about your visit
+      description: Five short questions. It takes about a minute.
+      controls:
+        - title: Start
+```
 
-The project operates by wrapping your provided properties in a `Layout` component from the `@fnet/react-layout-asya` library. This allows you to render dialog forms with consistent structure and design, focusing only on your specific content and logic.
+It is the frame of a screen (`@fnet/react-layout-asya`) with no content: a title, a
+description, `progress` (a number for how far, `true` for busy) and buttons. A button without
+an action of its own says the step is done, and the flow goes on; with `m::action` it runs
+steps of the flow instead.
 
-## Key Features
+As a React component:
 
-- **Layout Management**: Utilizes `@fnet/react-layout-asya` to handle the structural layout of dialog forms.
-- **Ease of Use**: Simplifies the integration process by exposing a single component that takes care of the dialog presentation.
+```jsx
+import Dialog from '@fnet/form-dialog';
 
-## Conclusion
+<Dialog title="Thank you" description="Your answers are on their way." />
+```
 
-The @fnet/form-dialog project serves as a handy tool for developers looking to streamline their dialog form creation with minimal setup. By handling layout concerns, it enables you to concentrate on developing the form's content and logic efficiently.
+The reference:
+[.justai/expert/reference/form-dialog.md](https://github.com/fnetai/form-dialog/blob/main/.justai/expert/reference/form-dialog.md).
