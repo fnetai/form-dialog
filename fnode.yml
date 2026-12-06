@@ -2,7 +2,7 @@ name: form-dialog
 
 npm::name: "@fnet/form-dialog"
 
-s::repo.url: https://gitlab.com/fnetai/form-dialog.git
+s::repo.url: https://github.com/fnetai/form-dialog.git
 
 features:
   cli: false
