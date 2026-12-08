@@ -5,6 +5,7 @@ npm::name: "@fnet/form-dialog"
 s::repo.url: https://github.com/fnetai/form-dialog.git
 
 features:
+  s::runtime.type: bun
   cli: false
   app: false
   
